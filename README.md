@@ -29,7 +29,7 @@ Road-safety analysis of Indian accident data: Pandas preprocessing, Tableau dash
 
 ### Toolbox
 
-- **Languages:** Python, C, C++, Java, SQL
+- **Languages:** Python, HTML
 - **Security:** Burp Suite, Wireshark, Nmap, Linux, cryptography, MITRE ATT&CK
 - **Data and cloud:** scikit-learn, Pandas, Tableau, Flask, Microsoft Azure basics
 - **Currently studying for:** CompTIA Security+ and Microsoft SC-200
