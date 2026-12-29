@@ -1,6 +1,6 @@
 ## Hi, I'm Edithil Mohan Kumar
 
-Final-year B.Tech CSE (Cyber Security) student at Hindustan Institute of Technology and Science, Chennai (CGPA 8.68).
+Final-year B.Tech CSE (Cyber Security) student.
 
 I like building security tools that explain themselves: threat detection, applied cryptography and phishing defense. Long term I want to lead security strategy as a CISO, and my next step is a Master's in Information Security.
 
@@ -16,13 +16,13 @@ Each repo has tests, a README with screenshots, and the original first version k
 
 ### Final-year project
 
-**Adaptive Multi-Agent AI Framework for Cloud Threat Detection** (with Rosh Baby Philip, guided by Dr. Sharath P. Raju)
+**Adaptive Multi-Agent AI Framework for Cloud Threat Detection** (team project)
 
 A multi-agent pipeline that normalises cloud security events, scores them with an ensemble of anomaly detectors, maps them to MITRE ATT&CK and recommends tiered responses with a human in the loop. Built and evaluated on synthetic telemetry modelled on known Microsoft Azure and Oracle Cloud threat patterns.
 
 ### Experience
 
-**Data Analytics Intern**, Quest Innovative Solutions (QIS Academy), Trivandrum · Jun to Jul 2025
+**Data Analytics Intern**
 Road-safety analysis of Indian accident data: Pandas preprocessing, Tableau dashboards and a Random Forest severity model.
 
 **Deloitte Data Analytics Job Simulation** (Forage) · Tableau dashboard on machine telemetry and Excel pay-equality analysis.
@@ -40,4 +40,4 @@ CTF player at inter-college events (cryptography and web challenges) and a solo 
 
 ### Contact
 
-[LinkedIn](https://www.linkedin.com/in/edithil-mohan-kumar-718666426) · mohankumar.csec@gmail.com
+[LinkedIn](https://www.linkedin.com/in/edithil-mohan-kumar-718666426)
